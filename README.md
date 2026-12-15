@@ -14,7 +14,7 @@ Statistical analysis of Connecticut cannabis retail sales using public data from
 
 ## Key Results
 - **Adult-Use vs Medical**: A t-test on monthly market totals shows Adult-Use sales are substantially and statistically significantly higher than Medical (t = 14.83, p ≈ 0).
-- **Market trends**: A multi-linear regression with a year × market interaction shows the markets are moving in opposite directions. Medical is declining (~–$361k per year, p < 0.001). Adult-Use is rising (~+$274k per year; the year × Adult-Use interaction is significant at p = 0.001). A simple regression of total sales on year is not significant, consistent with the opposing trends.
+- **Market trends**: A multi-linear regression with a year × market interaction shows the markets are moving in opposite directions. Medical is declining (`~`–$361k per year, p < 0.001). Adult-Use is rising (`~`+$274k per year; the year × Adult-Use interaction is significant at p = 0.001). A simple regression of total sales on year is not significant, consistent with the opposing trends.
 - **Price per gram**: No detectable linear relationship with monthly sales (R² < 0.001). Median price per gram has declined across years.
 - **Product mix**: Flower remains the largest category by total sales; vape is a clear second.
 
