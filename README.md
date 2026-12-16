@@ -26,3 +26,8 @@ Statistical analysis of Connecticut cannabis retail sales using public data from
 
 ## Notes
 Market-level tests used aggregated monthly totals to avoid product-level dependence. The incomplete 2026 year is a limitation for the Adult-Use slope estimate.
+
+## Files
+- 1-pager PDF with findings and appendix figures
+- Python scripts for data preparation, statistical tests, and regressions
+- SQL queries used to extract and aggregate the source data
